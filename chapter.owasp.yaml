@@ -1,0 +1,32 @@
+community:
+  - name: chapter-dallas
+    platform: slack
+    url: https://owasp.slack.com/archives/C1TAC2693
+leaders:
+  - name: Zack Hatfield
+    email: zack.hatfield@owasp.org
+  - name: Anil Mahale
+    email: anil.mahale@owasp.org
+  - name: Abhishek Gandhi
+    email: abhishek.gandhi@owasp.org
+  - name: Jeromme Lawler
+    email: jeromme.lawler@owasp.org
+location:
+  country: United States
+  country_code: US
+  region: Texas
+  city: Dallas
+  postal_code: '75201'
+  latitude: 32.77480490000001
+  longitude: -96.86081128092721
+meetup_group: Dallas-The-Open-Web-Application-Security-Project-Meetup
+name: OWASP Dallas
+repositories:
+  - name: www-chapter-dallas
+    url: https://github.com/OWASP/www-chapter-dallas
+    description: OWASP Foundation Web Repository
+tags:
+  - Dallas
+  - Fort
+  - Worth
+website: https://owasp.org/www-chapter-dallas
